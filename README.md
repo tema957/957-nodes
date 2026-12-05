@@ -6,8 +6,8 @@
 | Platform | Download | Версия |
 | --- | --- | --- |
 | Windows 10 / 11 · x64 | [**Download for Windows · Скачать EXE**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.8/957-messenger-windows-x64.exe) | 1.0.8 |
-| Android 8+ | [**Download for Android · Скачать APK**](https://github.com/tema957/matrix-957/releases/download/v1.0.8/957-community.apk) | 1.0.8 |
-| Android 9+ · from 0.44 / переход с 0.44 | [One-time migration · Переходный APK](https://github.com/tema957/matrix-957/releases/download/v1.0.8/957-migrate-android9.apk) | 1.0.8 |
+| Android 8+ | [**Download for Android · Скачать APK**](https://github.com/tema957/matrix-957/releases/download/v1.0.12/957-community.apk) | 1.0.12 |
+| Android 9+ · from 0.44 / переход с 0.44 | [One-time migration · Переходный APK](https://github.com/tema957/matrix-957/releases/download/v1.0.12/957-migrate-android9.apk) | 1.0.12 |
 | Linux Desktop · x86-64 · glibc 2.35+ | [**Standalone desktop · Скачать приложение**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.8/957-messenger-linux-x86_64-1.0.8.tar.gz) | 1.0.8 |
 | Ubuntu Desktop / Server · amd64 | [**Download DEB · Скачать пакет**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.8/957-node_1.0.8-1_amd64.deb) | 1.0.8 |
 | Ubuntu Desktop / Server · arm64 | [**Download ARM64 DEB · Скачать пакет**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.8/957-node_1.0.8-1_arm64.deb) | 1.0.8 |
@@ -18,9 +18,9 @@
 
 **Linux Desktop archive** · Extract the archive and run `./957` in the extracted `957` folder. Распакуйте архив и запустите `./957` из папки `957`.
 
-**Internet chats** · Trial delivery is free. Paid messages stay on the sending device. Mainnet settlement and relay payouts are unavailable. Wallet transfers can incur network fees.
+**Android 1.0.12** · Paid chat requires the approved Solana V2 mainnet program. The upgrade and the first real delivery payout are pending. VPN settlement between two physical devices on independent Internet connections is awaiting verification.
 
-**Переписка через интернет** · Пробная доставка бесплатна. Платные сообщения остаются на устройстве отправителя. Расчёты в основной сети и выплаты узлам пока недоступны. При переводах из кошелька возможна комиссия криптосети.
+**Android 1.0.12** · Для платной переписки требуется утверждённая программа Solana V2. Обновление основной сети и первая выплата за доставку ещё ожидаются. Расчёт за VPN между двумя физическими устройствами в независимых интернет-сетях ещё предстоит проверить.
 
 **New in 1.0.8** · Change your recovery password in Profile. Wallet password options in 957 PAY vary by platform. Export a new backup after the change. Previous copies and other devices keep their old passwords.
 
@@ -28,7 +28,7 @@
 
 On **Android**, open **Profile → 957 PAY** to create or restore a wallet. На **Android** откройте **Профиль → 957 PAY**, чтобы создать или восстановить кошелёк.
 
-[Android release notes](https://github.com/tema957/matrix-957/releases/tag/v1.0.8) · [Windows and Linux release notes](https://github.com/tema957/matrix-957/releases/tag/clients-v1.0.8)
+[Android release notes](https://github.com/tema957/matrix-957/releases/tag/v1.0.12) · [Windows and Linux release notes](https://github.com/tema957/matrix-957/releases/tag/clients-v1.0.8)
 
 ## Network 957
 
