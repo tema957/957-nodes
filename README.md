@@ -5,12 +5,12 @@
 
 | Platform | Download | Версия |
 | --- | --- | --- |
-| Windows 10 / 11 · x64 | [**Download for Windows · Скачать EXE**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.0/957-messenger-windows-x64.exe) | 1.0.0 |
-| Android 8+ · fresh install / новая установка | [**Download for Android · Скачать APK**](https://github.com/tema957/matrix-957/releases/download/v1.0.0/957-community.apk) | 1.0.0 |
-| Android 9+ · existing 0.44 install / переход с 0.44 | [One-time migration APK · Переходный APK](https://github.com/tema957/matrix-957/releases/download/v1.0.0/957-migrate-android9.apk) | 1.0.0 |
-| Linux Desktop · x86-64 · glibc 2.35+ | [**Standalone desktop · Скачать приложение**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.0/957-messenger-linux-x86_64-1.0.0.tar.gz) | 1.0.0 |
-| Ubuntu Desktop / Server · amd64 | [**Download DEB · Скачать пакет**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.0/957-node_1.0.0-1_amd64.deb) | 1.0.0 |
-| Ubuntu Desktop / Server · arm64 | [**Download ARM64 DEB · Скачать пакет**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.0/957-node_1.0.0-1_arm64.deb) | 1.0.0 |
+| Windows 10 / 11 · x64 | [**Download for Windows · Скачать EXE**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.7/957-messenger-windows-x64.exe) | 1.0.7 |
+| Android 8+ | [**Download for Android · Скачать APK**](https://github.com/tema957/matrix-957/releases/download/v1.0.7/957-community.apk) | 1.0.7 |
+| Android 9+ · from 0.44 / переход с 0.44 | [One-time migration · Переходный APK](https://github.com/tema957/matrix-957/releases/download/v1.0.7/957-migrate-android9.apk) | 1.0.7 |
+| Linux Desktop · x86-64 · glibc 2.35+ | [**Standalone desktop · Скачать приложение**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.7/957-messenger-linux-x86_64-1.0.7.tar.gz) | 1.0.7 |
+| Ubuntu Desktop / Server · amd64 | [**Download DEB · Скачать пакет**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.7/957-node_1.0.7-1_amd64.deb) | 1.0.7 |
+| Ubuntu Desktop / Server · arm64 | [**Download ARM64 DEB · Скачать пакет**](https://github.com/tema957/matrix-957/releases/download/clients-v1.0.7/957-node_1.0.7-1_arm64.deb) | 1.0.7 |
 
 **Windows and Linux** open the desktop messenger and Wallet 957. Run `957-desktop` on a Linux desktop, `957-wallet` for the terminal wallet or `957-node` for the server node. Windows may show **Unknown publisher** for this EXE. Release files have a separate signed 957 manifest.
 
@@ -18,11 +18,13 @@
 
 **Linux Desktop archive** · Extract the archive and run `./957` in the extracted `957` folder. Распакуйте архив и запустите `./957` из папки `957`.
 
-Internet messaging in this release uses test delivery with zero charges and zero relay payouts. Интернет-доставка в этом выпуске работает в тестовом режиме без списаний и вознаграждений.
+**Internet chats** · Trial delivery is free. Paid messages stay on the sending device. Mainnet settlement and relay payouts are unavailable. Wallet transfers can incur network fees.
+
+**Переписка через интернет** · Пробная доставка бесплатна. Платные сообщения остаются на устройстве отправителя. Расчёты в основной сети и выплаты узлам пока недоступны. При переводах из кошелька возможна комиссия криптосети.
 
 On **Android**, open **Profile → 957 PAY** to create or restore a wallet. На **Android** откройте **Профиль → 957 PAY**, чтобы создать или восстановить кошелёк.
 
-[Android release notes](https://github.com/tema957/matrix-957/releases/tag/v1.0.0) · [Windows and Linux release notes](https://github.com/tema957/matrix-957/releases/tag/clients-v1.0.0)
+[Android release notes](https://github.com/tema957/matrix-957/releases/tag/v1.0.7) · [Windows and Linux release notes](https://github.com/tema957/matrix-957/releases/tag/clients-v1.0.7)
 
 ## Network 957
 
